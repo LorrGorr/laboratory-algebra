@@ -1,0 +1,38 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2cm]{geometry}
+
+\begin{document}
+\title{3. Исследование однородной системы}
+\date{}
+\maketitle
+
+Дана матрица A.
+\[
+\left(
+\begin{array}{ccc}
+1 & 1 & 2\\
+2 & 3 & 1\\
+3 & 2 & 4
+\end{array}
+\right).
+\]
+
+1) Определим размерность пространства решений по формуле
+\(\dim \operatorname{Ker} A = n - \operatorname{rank} A\):
+
+Размер матрицы А — \(3 \times 3\), следовательно количество неизвестных n=3.
+
+Ранг матрицы А равен 3 (см. задание 1, пункт 2).
+
+Тогда:
+\[
+\dim \operatorname{Ker} A = 3 - 3 = 0
+\]
+
+2) \(\det A \neq 0\), тогда по правилу Крамера система имеет ровно одно решение. Следовательно, нулевое решение является единственным.
+
+\end{document}
